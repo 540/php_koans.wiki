@@ -2,9 +2,9 @@
 
 We are delighted that you want to be part of this project! If you have an idea for a new koan that you would like to implement, simply follow these steps to collaborate with us:
 
-1. Clone the repository and set it up locally (remember composer install).
+1. Clone the repository and set it up locally.
 
-2. Install Grum using Composer: `composer require --dev phpro/grumphp`. We have a pre-commit hook configured with certain rules to ensure clean code.
+2. Run `composer install`
 
 3. Implement the koan on a new branch that branches off from `master`. If you're already part of the project, please follow the defined standards for commits and branch naming. For branches: `numberIssue-name-of-branch`. For commits: `[numberIssue] - Name of commit`. Remember that in numberIssue you must replace it with the number of the issue to which it refers and name-of-branch with the descriptive name of the branch (same with commits).
 
