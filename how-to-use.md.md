@@ -1,6 +1,6 @@
 # How to Use PhpKoans
 
-To get started with PhpKoans, it's important to read the [README.md](https://github.com/540/php_koans/blob/master/README.md) file first. It will guide you on how to install all the necessary components and provide instructions on running the koans.
+To get started with PhpKoans, it's important to read the [README.md](https://github.com/540/php_koans/blob/master/README.md) file first. It will guide you on how to install all the necessary components and provide instructions on running the koans. Remember that in order to run the tests you must first run the `composer install` command.
 
 We recommend following the suggested order below, which provides a progressive difficulty level:
 
