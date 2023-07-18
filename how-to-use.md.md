@@ -1,6 +1,6 @@
 # How to Use PhpKoans
 
-To get started with PhpKoans, it's important to read the **README.md** file first. It will guide you on how to install all the necessary components and provide instructions on running the koans.
+To get started with PhpKoans, it's important to read the [README.md](https://github.com/540/php_koans/blob/master/README.md) file first. It will guide you on how to install all the necessary components and provide instructions on running the koans.
 
 We recommend following the suggested order below, which provides a progressive difficulty level:
 
@@ -43,7 +43,7 @@ By following this progressive order, you'll gradually build your PHP skills and 
 
 If you ever find yourself stuck at any point during the koans, don't worry! We've got you covered.
 
-Inside the `koansSolutions` folder, you'll find the implemented solutions for the koans. However, keep in mind that there are multiple possible solutions to each koan.
+Inside the [koansSolutions](https://github.com/540/php_koans/tree/master/koansSolutions) folder, you'll find the implemented solutions for the koans. However, keep in mind that there are multiple possible solutions to each koan.
 
 Feel free to take a peek at the solutions when needed, but we encourage you to explore different approaches and challenge yourself to come up with your own solutions.
 
