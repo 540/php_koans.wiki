@@ -12,7 +12,7 @@ Explore the above links to find more information!
 
 ## Contributing
 
-If you would like to contribute to PhpKoans, we invite you to review our [GitHub repository](https://github.com/your-username/PhpKoans) and follow the guidelines provided on the "Want to contribute? Rules" page.
+If you would like to contribute to PhpKoans, we invite you to review our [GitHub repository](https://github.com/540/php_koans) and follow the guidelines provided on the "Want to contribute? Rules" page.
 
 We hope you enjoy learning with PhpKoans!
 
